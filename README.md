@@ -63,7 +63,6 @@ The notebook measured these before the final settings were chosen, so they descr
 
 - The merge settings were picked on the same 180 clips the scores are reported on. Expect a slightly higher error on unseen data.
 - Only the 29 listed fillers can be restored. Repeated words and false starts are not handled.
-- The settings file published with the model comes from a slightly different run. It allows up to 10 fillers for an empty transcript instead of 2, and records a mean WER of 0.165 for the one-per-gap merge. Running the published model may not give exactly 0.158.
 
 ## Files
 
